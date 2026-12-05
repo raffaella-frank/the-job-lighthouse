@@ -1,0 +1,6 @@
+python-jobspy
+pandas
+pyyaml
+requests
+beautifulsoup4
+streamlit>=1.65

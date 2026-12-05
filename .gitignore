@@ -1,0 +1,21 @@
+# ---- personal data – never upload ----
+config.yaml
+config_backup.yaml
+results/
+seen_jobs.json
+status.json
+highscore.json
+horizon.json
+applications.json
+my_profile.*
+ai_profile.json
+
+# ---- local files ----
+.venv/
+__pycache__/
+*.pyc
+backup*/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.zip

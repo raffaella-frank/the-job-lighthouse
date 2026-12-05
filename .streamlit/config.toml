@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#0E7490"
+backgroundColor = "#F7F9FB"
+secondaryBackgroundColor = "#EEF3F7"
+textColor = "#14213D"
+linkColor = "#0E7490"
+borderColor = "#DCE3EA"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["30px", "23px", "19px", "16px", "15px", "14px"]
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+dataframeBorderColor = "#DCE3EA"
+dataframeHeaderBackgroundColor = "#EEF3F7"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+showEmailPrompt = false
+
